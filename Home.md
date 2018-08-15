@@ -1,0 +1,1 @@
+Dummy travel site page, created as my code learning project
